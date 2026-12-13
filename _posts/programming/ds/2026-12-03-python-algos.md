@@ -65,3 +65,10 @@ with open("logs.txt", "r") as f:
 with open("logs.txt", "r") as f:
   f.seek(-5, os.SEEK_CUR)
 ```
+
+#### Reading from stdin
+```
+### read stdin line by line
+for line in sys.stdin:
+  print(line)
+```
