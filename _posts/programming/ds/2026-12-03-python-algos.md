@@ -52,4 +52,16 @@ with open("logs.txt", "r") as f:
 ### Read all lines of the file
 with open("logs.txt", "r") as f:
   f.readlines()    # not recommended for large files or when file size is unknown
+
+### Seek to position relative to start of the file
+with open("logs.txt", "r") as f:
+  f.seek(0, os.SEEK_SET)
+
+### Seek to position relative to end of the file (e.g. 5th last byte)
+with open("logs.txt", "r") as f:
+  f.seek(-5, os.SEEK_END)
+
+### Seek relative to current position
+with open("logs.txt", "r") as f:
+  f.seek(-5, os.SEEK_CUR)
 ```
