@@ -23,7 +23,8 @@ return
 
 #### File Handling
 Quick pointers:
- * \CRLF is two bytes - \CR (carriage return) and \LF (line feed) as was used originally in teletype machines
+ * \n is a one byte on Linux and Mac
+ * \CR\LF is two bytes on WINDOWS - \CR (carriage return) and \LF (line feed) as was used originally in teletype machines
 ```
 ### Reading a file line by line
 with open("logs.txt", "r") as file:
