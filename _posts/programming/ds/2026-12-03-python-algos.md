@@ -86,4 +86,7 @@ d[5] += 1
 
 d = defaultdict(list)
 d[5].append(3)
+
+d = defaultdict(dict)
+d["src"]["dest"] = d["src"].get("dest", 0) + 1
 ```
