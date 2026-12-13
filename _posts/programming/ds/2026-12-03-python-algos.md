@@ -23,8 +23,9 @@ return
 
 #### File Handling
 Quick pointers:
- * \n is a one byte on Linux and Mac
- * \CR\LF is two bytes on WINDOWS - \CR (carriage return) and \LF (line feed) as was used originally in teletype machines
+ * \n (line feed) is a one byte on Linux and Mac.
+ * \CR\LF is two bytes on WINDOWS - \CR (carriage return) and \LF (line feed) as was used originally in teletype machines.
+ * File modes "r" (read-only) and "r+" (read and write without overwrite) suffice for most cases.
 ```
 ### Reading a file line by line
 with open("logs.txt", "r") as file:
@@ -37,7 +38,7 @@ for line in open("logs.txt", "r"):  # memory efficient as the whole file is not 
 
 ### Open file for reading and writing (without overwriting)
 with open("logs.txt", "r+") as file:
-  f.write("hello")  -> writes over the first 5 bytes of the file
+  f.write("hello")  # writes over the first 5 bytes of the file
 
 ### Overwrite existing file
 with open("logs.txt", "w") as f:
