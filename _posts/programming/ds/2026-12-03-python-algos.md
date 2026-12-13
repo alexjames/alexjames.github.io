@@ -49,9 +49,13 @@ with open("logs.txt", "w") as f:
 with open("logs.txt", "r") as f:
   f.readline()
 
-### Read all lines of the file
+### Read whole file
 with open("logs.txt", "r") as f:
-  f.readlines()    # not recommended for large files or when file size is unknown
+  f.read()    # not recommended for large files or when file size is unknown
+
+### Read all lines of a file into a list
+with open("logs.txt", "r") as f:
+  f.readlines()    # returns a list of all lines
 
 ### Seek to position relative to start of the file
 with open("logs.txt", "r") as f:
