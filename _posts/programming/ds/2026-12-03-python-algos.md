@@ -46,4 +46,8 @@ with open("logs.txt", "w") as f:
 ### Read a line from the current file pointer position:
 with open("logs.txt", "r") as f:
   f.readline()
+
+### Read all lines of the file
+with open("logs.txt", "r") as f:
+  f.readlines()    # not recommended for large files or when file size is unknown
 ```
