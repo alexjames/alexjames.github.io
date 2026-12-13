@@ -29,6 +29,6 @@ with open("logs.txt", "r") as file:
     print(line)
 
 ### Reading a file line by line (alt)
-for line in open("logs.txt", "r"):
+for line in open("logs.txt", "r"):  # memory efficient as the whole file is not loaded in memory and only read in blocks
   print(line)
 ```
