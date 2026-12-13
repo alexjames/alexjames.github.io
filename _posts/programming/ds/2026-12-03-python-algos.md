@@ -22,6 +22,8 @@ return
 ```
 
 #### File Handling
+Quick pointers:
+ * \CRLF is two bytes - \CR (carriage return) and \LF (line feed) as was used originally in teletype machines
 ```
 ### Reading a file line by line
 with open("logs.txt", "r") as file:
@@ -31,4 +33,17 @@ with open("logs.txt", "r") as file:
 ### Reading a file line by line (alt)
 for line in open("logs.txt", "r"):  # memory efficient as the whole file is not loaded in memory and only read in blocks
   print(line)
+
+### Open file for reading and writing (without overwriting)
+with open("logs.txt", "r+") as file:
+  f.write("hello")  -> writes over the first 5 bytes of the file
+
+### Overwrite existing file
+with open("logs.txt", "w") as f:
+  f.write("alex\n")
+  f.write("is awesome\n")
+
+### Read a line from the current file pointer position:
+with open("logs.txt", "r") as f:
+  f.readline()
 ```
