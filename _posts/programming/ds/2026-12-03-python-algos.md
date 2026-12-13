@@ -76,3 +76,14 @@ with open("logs.txt", "r") as f:
 for line in sys.stdin:
   print(line)
 ```
+
+#### default dict (`defaultdict`)
+```
+from collections import defaultdict
+
+d = defaultdict(int)  # all keys initialized to 0
+d[5] += 1
+
+d = defaultdict(list)
+d[5].append(3)
+```
