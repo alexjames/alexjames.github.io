@@ -20,3 +20,15 @@ for dr, dc in directions:
   dfs_helper(r + dr, c + dc)
 return
 ```
+
+#### File Handling
+```
+### Reading a file line by line
+with open("logs.txt", "r") as file:
+  for line in file:
+    print(line)
+
+### Reading a file line by line (alt)
+for line in open("logs.txt", "r"):
+  print(line)
+```
