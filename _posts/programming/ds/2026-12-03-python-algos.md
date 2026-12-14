@@ -70,6 +70,23 @@ with open("logs.txt", "r") as f:
   f.seek(-5, os.SEEK_CUR)
 ```
 
+#### Time handling
+```
+from datetime import datetime, timedelta
+
+ts1_str = "2026-12-14T09:45:01.102Z"
+ts2_str = "2026-12-14T10:20:00.000Z"
+
+ts1 = datetime.fromisoformat(ts1_str)
+ts2 = datetime.fromisoformat(ts2_str)
+
+# Use abs() if ts2 might be earlier than ts1
+diff = abs(ts2 - ts1)
+
+is_under_one_hour = diff < timedelta(hours=1)
+print(is_under_one_hour)  # True
+```
+
 #### Reading from stdin
 ```
 ### read stdin line by line
