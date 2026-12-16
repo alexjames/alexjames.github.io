@@ -12,6 +12,12 @@ Here are implementation of common data structures in Python.
 indices = [0] * 10
 ```
 
+#### String cases
+```
+"text".upper()
+"text".lower()
+```
+
 #### Traversing neighbors in a matrix
 ```
 directions = [(-1, 0), (1, 0), (0, -1), (0, 1)]
