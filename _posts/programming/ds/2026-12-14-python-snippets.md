@@ -17,6 +17,21 @@ indices = [0] * 10
 "text".upper()
 "text".lower()
 ```
+#### Unit Tests
+`assertEqual`, `assertNotEqual`, `assertTrue`, `assertFalse`.
+```
+import unittest
+
+class TestMyFunc(unittest.TestCase):
+    def test_ret3(self):
+        self.assertEqual(retsomething(), ["3"])
+
+unittest.main()
+
+...
+def retsomething():
+    return ["3"]
+```
 
 #### Traversing neighbors in a matrix
 ```
