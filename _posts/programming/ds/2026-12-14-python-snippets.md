@@ -128,3 +128,37 @@ d[5].append(3)
 d = defaultdict(dict)
 d["src"]["dest"] = d["src"].get("dest", 0) + 1
 ```
+
+### Request Library
+```
+import requests
+
+response = requests.get(
+    "https://api.github.com/search/repositories",
+    params={"q": "language:python", "sort": "stars"},
+    timeout=10,
+)
+
+# Raise an HTTPError for bad status codes (4xx or 5xx)
+response.raise_for_status()
+
+data = response.json()
+print(data["items"][0]["name"])
+
+
+
+import requests
+
+payload = {"username": "alex", "role": "admin"}
+headers = {"Authorization": "Bearer YOUR_TOKEN"}
+
+# Use `json=` to automatically serialize a dict and set Content-Type to application/json
+response = requests.post(
+    "https://httpbin.org", json=payload, headers=headers, timeout=10
+)
+
+print(response.status_code)  # e.g., 200 or 201
+print(response.json())
+```
+
+###
