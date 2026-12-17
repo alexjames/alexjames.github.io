@@ -39,3 +39,12 @@ DFS is exactly the same code a BFS, just switching the `queue` for a `stack`.
                     s.append((nr, nc))
                     seen[(nr, nc)] = True
 ```
+
+#### Sorting
+```
+sorted([1,6,3,5,8,4])  ---> [1, 3, 4, 5, 6, 8]
+
+sorted([1,6,3,5,8,4], reverse=True) ---> [8, 6, 5, 4, 3, 1]
+
+sorted([(1, 1),(1,6),(2, 3)], key=lambda k: k[1]) ---> [(1, 1), (2, 3), (1, 6)]
+```
